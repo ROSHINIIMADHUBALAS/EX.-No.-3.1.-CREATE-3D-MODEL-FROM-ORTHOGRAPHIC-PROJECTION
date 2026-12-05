@@ -65,7 +65,8 @@ To create a 3D solid model and generate the 2D orthographic engineering drawing 
 
 
 ## OUTPUT:
-<img width="1102" height="766" alt="Screenshot 2026-11-21 150439" src="https://github.com/user-attachments/assets/859a21c0-dad8-4a6f-b38e-a24cfe8e7500" />
+<img width="1157" height="792" alt="Screenshot 2026-12-05 232627" src="https://github.com/user-attachments/assets/e61dd77c-58fc-48c2-920a-07e092a226db" />
+
 ROSHINII MADHUBALA S
 
 26007010
