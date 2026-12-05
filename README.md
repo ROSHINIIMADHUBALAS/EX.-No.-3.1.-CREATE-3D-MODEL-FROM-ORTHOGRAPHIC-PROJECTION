@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:29/11/26
+## DATE:02/11/26
 
 ## Aim
 To create a 3D solid model and generate the 2D orthographic engineering drawing (Front, Top, and Side views) with complete dimensions of a Fork End using CAD modeling software (Autodesk Inventor / SolidWorks).
